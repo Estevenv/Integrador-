@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tu Moto</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="icon" href="Imagenes/Logomoto.ico" id="icon">
+</head>
+<body>
+    <header>
+    <div class="container">
+      <h1 class="logo">Tu Moto</h1>
+      <nav id="menu">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="registrar.html">Registro</a></li>
+          <li><a href="iniciar.html">Iniciar Sesión</a></li>
+          <li><a href="control.html">Control de Mantenimientos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <center>
+      <section class="registro">
+        <h2>Registro de Mantenimientos</h2>
+      <form class="registro-form" method="POST" action="guardar_registro.php">
+      <fieldset>
+        <legend id="titulo">Crear cuenta</legend>
+        
+        <label for="nombre">Nombres y Apellidos: </label>
+        <input type="text" id="nombre" name="nombre" placeholder="Andrey Villa Vasquez" required>
+
+        <label for="correo">Correo: </label>
+        <input type="email" id="correo" name="correo" placeholder="andrey.villa@example.com" required>
+
+        <label for="cedula">Cédula: </label>
+        <input type="number" id="cedula" name="cedula" placeholder="1234567890" required>
+
+        <label for="contrasena">Contraseña: </label>
+        <input type="password" id="contrasena" name="contrasena" placeholder="Minimo 8 caracteres" required>
+
+        <label for="tipoMoto">Tipo de Moto: </label>
+        <select id="tipoMoto" name="tipoMoto" required>
+            <option>--SELECCIONA--</option>
+            <option>Deportiva</option>
+            <option>Enduro</option>
+            <option>Scooter</option>
+            <option>Custom</option>
+            <option>Touring</option>
+        </select><br><br>
+
+        <button type="submit" class="btn">Guardar Registro</button>
+    </fieldset>
+    </center>
+    </form>
+  </main>
+  
+
+    <footer>
+        <center>
+            <p>&copy; 2026 Tu Moto. Todos los derechos reservados.</p>
+        </center>
+  </footer>
+    
+</body>
+</html>

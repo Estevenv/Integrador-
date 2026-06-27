@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tu Moto</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="icon" href="Imagenes/Logomoto.ico" id="icon">
+</head>
+<body>
+    <header>
+    <div class="container">
+      <h1 class="logo">Tu Moto</h1>
+      <nav id="menu">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="registrar.html">Registro</a></li>
+          <li><a href="iniciar.html">Iniciar Sesión</a></li>
+          <li><a href="control.html">Control de Mantenimientos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="registro">
+      <h2>Registro de Mantenimientos</h2>
+      <form class="registro-form" method="POST" action="guardar_mantenimiento.php">
+        <label for="fecha">Fecha:</label>
+        <input type="date" id="fecha" required>
+
+        <label for="servicio">Tipo de Servicio:</label>
+        <select id="servicio" required>
+          <option value="">Seleccione...</option>
+          <option value="aceite">Cambio de Aceite</option>
+          <option value="frenos">Revisión de Frenos</option>
+          <option value="motor">Reparación de Motor</option>
+          <option value="otros">Otros</option>
+        </select>
+
+        <label for="taller">Taller/Mecánico:</label>
+        <input type="text" id="taller" placeholder="Nombre del taller o mecánico" required>
+
+        <label for="observaciones">Observaciones:</label>
+        <textarea id="observaciones" placeholder="Detalles del mantenimiento"></textarea>
+
+        <button type="submit" class="btn">Guardar Registro</button>
+      </form>
+    </section>
+
+    <section class="historial">
+      <h2>Historial de Mantenimientos</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Fecha</th>
+            <th>Servicio</th>
+            <th>Taller</th>
+            <th>Observaciones</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2026-06-20</td>
+            <td>Cambio de Aceite</td>
+            <td>Motos Medellín</td>
+            <td>Se cambió aceite 20W50</td>
+          </tr>
+          <tr>
+            <td>2026-06-10</td>
+            <td>Revisión de Frenos</td>
+            <td>Taller El Rápido</td>
+            <td>Pastillas delanteras nuevas</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <center>
+      <p>&copy; 2026 Tu Moto. Todos los derechos reservados.</p>
+    </center>
+  </footer>
+    
+</body>
+</html>
